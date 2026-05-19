@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+REG022,Regional office 22,Growth,98.39,49.9,81.0,858979
+REG023,Regional office 23,Growth,94.91,51.1,79.4,792899
+REG011,Regional office 11,Strategic,84.84,50.8,80.0,657320
+REG024,Regional office 24,Core,84.69,52.3,80.4,644243
+REG016,Regional office 16,Strategic,83.96,49.5,81.3,661937
+REG036,Regional office 36,Core,83.39,51.7,79.8,627780
+REG029,Regional office 29,Growth,82.88,47.5,79.5,655947
+REG019,Regional office 19,Growth,81.19,52.4,81.1,597428
+REG026,Regional office 26,Watch,81.08,50.6,81.5,612739
+REG017,Regional office 17,Growth,81.07,51.7,79.5,594263
+REG009,Regional office 9,Growth,79.61,51.8,81.5,582170
+REG030,Regional office 30,Strategic,79.34,51.8,80.4,573325
+REG008,Regional office 8,Watch,78.81,49.7,79.9,582042
+REG004,Regional office 4,Growth,78.45,49.9,80.9,579571
+REG002,Regional office 2,Watch,78.06,48.8,81.1,584734
+REG020,Regional office 20,Core,77.37,50.5,81.4,562029
+REG007,Regional office 7,Core,77.21,51.5,80.6,546753
+REG021,Regional office 21,Watch,77.06,50.5,80.2,551704
+REG005,Regional office 5,Strategic,76.76,52.1,81.2,538228
+REG032,Regional office 32,Growth,76.18,48.9,80.0,551991
+REG027,Regional office 27,Core,76.06,48.8,81.6,559027
+REG001,Regional office 1,Strategic,75.70,49.1,80.6,546305
+REG006,Regional office 6,Strategic,75.57,51.8,80.1,518932
+REG013,Regional office 13,Strategic,75.47,49.8,82.0,543356
+REG010,Regional office 10,Watch,74.09,52.5,79.2,488893
