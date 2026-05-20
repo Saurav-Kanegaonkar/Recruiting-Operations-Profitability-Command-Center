@@ -1,0 +1,6 @@
+business_unit,q1_revenue_usd,weighted_forecast_usd,low_case_usd,high_case_usd,roi,recommended_action
+Executive Search,6468675.0,7034461.0,6260670.0,7808252.0,4.15,Increase capacity
+Technical Recruiting,6005923.0,6447458.0,5738238.0,7156679.0,1.47,Tighten spend
+HR Consulting,2386896.0,2608940.0,2321956.0,2895923.0,1.86,Protect margin
+Leadership Development,1098060.0,1217171.0,1083282.0,1351060.0,0.38,Tighten spend
+AI Platform Enablement,1057919.0,1158856.0,1031382.0,1286330.0,0.67,Tighten spend

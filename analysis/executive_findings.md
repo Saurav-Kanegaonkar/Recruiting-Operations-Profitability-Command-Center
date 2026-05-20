@@ -2,14 +2,16 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for recruiting operations profitability and BI.
+I modeled a synthetic global recruiting and HR consulting operation across seven offices, five service lines, 56 consultants, six months of funnel economics, workflow audits, and CRM data-quality checks.
 
 ## Findings
 
-- The highest-priority regional office is REG022 with a priority score of 98.39.
-- The top queue combines 49.9 average risk with 81.0 quality score and $858,979 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- Q1 modeled revenue is $17,017,473 with 36.9% operating margin after direct cost and acquisition spend.
+- Consultant productivity is 10.88 placements per consultant for the quarter, with average time-to-revenue of 61.4 days.
+- The highest-priority office is Frankfurt because its priority score combines revenue gap, manual workflow hours, data quality risk, and time-to-revenue drag.
+- The strongest business-unit ROI is Executive Search at 4.15x acquisition spend.
+- The largest data governance risk is late interview feedback in Tokyo at 10.3% failure rate.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which regional office risks need action, validation, or monitoring.
+Use the command center as the weekly business health artifact for leadership. First standardize CRM logging and FX-normalized revenue checks, then rebalance acquisition spend toward service lines with stronger ROI and cleaner funnel conversion.

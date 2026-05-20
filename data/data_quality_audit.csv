@@ -1,0 +1,43 @@
+office_id,office,check_name,sampled_rows,failed_rows,failure_rate,severity
+OFF_US_HQ,US Headquarters,missing stage owner,1075,39,0.0363,Medium
+OFF_US_HQ,US Headquarters,stale close date,447,28,0.0626,Medium
+OFF_US_HQ,US Headquarters,currency not normalized,651,16,0.0246,Watch
+OFF_US_HQ,US Headquarters,duplicate candidate profile,1211,63,0.052,Medium
+OFF_US_HQ,US Headquarters,late interview feedback,1212,82,0.0677,Medium
+OFF_US_HQ,US Headquarters,unmapped source channel,1032,12,0.0116,Watch
+OFF_US_WEST,US West,missing stage owner,740,16,0.0216,Watch
+OFF_US_WEST,US West,stale close date,978,27,0.0276,Watch
+OFF_US_WEST,US West,currency not normalized,771,13,0.0169,Watch
+OFF_US_WEST,US West,duplicate candidate profile,1144,43,0.0376,Medium
+OFF_US_WEST,US West,late interview feedback,581,48,0.0826,High
+OFF_US_WEST,US West,unmapped source channel,891,6,0.0067,Watch
+OFF_SEOUL,Seoul,missing stage owner,1013,31,0.0306,Watch
+OFF_SEOUL,Seoul,stale close date,476,25,0.0525,Medium
+OFF_SEOUL,Seoul,currency not normalized,812,14,0.0172,Watch
+OFF_SEOUL,Seoul,duplicate candidate profile,541,25,0.0462,Medium
+OFF_SEOUL,Seoul,late interview feedback,463,44,0.095,High
+OFF_SEOUL,Seoul,unmapped source channel,919,14,0.0152,Watch
+OFF_TOKYO,Tokyo,missing stage owner,403,9,0.0223,Watch
+OFF_TOKYO,Tokyo,stale close date,849,42,0.0495,Medium
+OFF_TOKYO,Tokyo,currency not normalized,739,24,0.0325,Watch
+OFF_TOKYO,Tokyo,duplicate candidate profile,1213,58,0.0478,Medium
+OFF_TOKYO,Tokyo,late interview feedback,1232,127,0.1031,High
+OFF_TOKYO,Tokyo,unmapped source channel,818,20,0.0244,Watch
+OFF_SINGAPORE,Singapore,missing stage owner,529,28,0.0529,Medium
+OFF_SINGAPORE,Singapore,stale close date,1262,74,0.0586,Medium
+OFF_SINGAPORE,Singapore,currency not normalized,1150,34,0.0296,Watch
+OFF_SINGAPORE,Singapore,duplicate candidate profile,366,27,0.0738,High
+OFF_SINGAPORE,Singapore,late interview feedback,745,55,0.0738,High
+OFF_SINGAPORE,Singapore,unmapped source channel,1144,8,0.007,Watch
+OFF_FRANKFURT,Frankfurt,missing stage owner,489,17,0.0348,Watch
+OFF_FRANKFURT,Frankfurt,stale close date,694,41,0.0591,Medium
+OFF_FRANKFURT,Frankfurt,currency not normalized,1178,53,0.045,Medium
+OFF_FRANKFURT,Frankfurt,duplicate candidate profile,1026,25,0.0244,Watch
+OFF_FRANKFURT,Frankfurt,late interview feedback,699,42,0.0601,Medium
+OFF_FRANKFURT,Frankfurt,unmapped source channel,581,18,0.031,Watch
+OFF_TORONTO,Toronto,missing stage owner,601,26,0.0433,Medium
+OFF_TORONTO,Toronto,stale close date,425,15,0.0353,Medium
+OFF_TORONTO,Toronto,currency not normalized,1176,7,0.006,Watch
+OFF_TORONTO,Toronto,duplicate candidate profile,578,29,0.0502,Medium
+OFF_TORONTO,Toronto,late interview feedback,1105,62,0.0561,Medium
+OFF_TORONTO,Toronto,unmapped source channel,334,6,0.018,Watch

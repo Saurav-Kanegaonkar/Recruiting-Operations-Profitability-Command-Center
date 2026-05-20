@@ -1,0 +1,43 @@
+office,check_name,failure_rate,failed_rows,severity,estimated_quarterly_risk_usd
+Tokyo,late interview feedback,0.1031,127,High,114317.0
+Seoul,late interview feedback,0.095,44,High,39586.0
+US West,late interview feedback,0.0826,48,High,43192.0
+Singapore,duplicate candidate profile,0.0738,27,High,24310.0
+Singapore,late interview feedback,0.0738,55,High,49483.0
+US Headquarters,late interview feedback,0.0677,82,Medium,73847.0
+US Headquarters,stale close date,0.0626,28,Medium,25184.0
+Frankfurt,late interview feedback,0.0601,42,Medium,37809.0
+Frankfurt,stale close date,0.0591,41,Medium,36914.0
+Singapore,stale close date,0.0586,74,Medium,66558.0
+Toronto,late interview feedback,0.0561,62,Medium,55791.0
+Singapore,missing stage owner,0.0529,28,Medium,25186.0
+Seoul,stale close date,0.0525,25,Medium,22491.0
+US Headquarters,duplicate candidate profile,0.052,63,Medium,56675.0
+Toronto,duplicate candidate profile,0.0502,29,Medium,26114.0
+Tokyo,stale close date,0.0495,42,Medium,37823.0
+Tokyo,duplicate candidate profile,0.0478,58,Medium,52183.0
+Seoul,duplicate candidate profile,0.0462,25,Medium,22495.0
+Frankfurt,currency not normalized,0.045,53,Medium,47709.0
+Toronto,missing stage owner,0.0433,26,Medium,23421.0
+US West,duplicate candidate profile,0.0376,43,Medium,38713.0
+US Headquarters,missing stage owner,0.0363,39,Medium,35120.0
+Toronto,stale close date,0.0353,15,Medium,13502.0
+Frankfurt,missing stage owner,0.0348,17,Watch,15315.0
+Tokyo,currency not normalized,0.0325,24,Watch,21616.0
+Frankfurt,unmapped source channel,0.031,18,Watch,16210.0
+Seoul,missing stage owner,0.0306,31,Watch,27898.0
+Singapore,currency not normalized,0.0296,34,Watch,30636.0
+US West,stale close date,0.0276,27,Watch,24294.0
+US Headquarters,currency not normalized,0.0246,16,Watch,14413.0
+Tokyo,unmapped source channel,0.0244,20,Watch,17963.0
+Frankfurt,duplicate candidate profile,0.0244,25,Watch,22531.0
+Tokyo,missing stage owner,0.0223,9,Watch,8088.0
+US West,missing stage owner,0.0216,16,Watch,14386.0
+Toronto,unmapped source channel,0.018,6,Watch,5411.0
+Seoul,currency not normalized,0.0172,14,Watch,12570.0
+US West,currency not normalized,0.0169,13,Watch,11727.0
+Seoul,unmapped source channel,0.0152,14,Watch,12572.0
+US Headquarters,unmapped source channel,0.0116,12,Watch,10774.0
+Singapore,unmapped source channel,0.007,8,Watch,7207.0
+US West,unmapped source channel,0.0067,6,Watch,5373.0
+Toronto,currency not normalized,0.006,7,Watch,6350.0

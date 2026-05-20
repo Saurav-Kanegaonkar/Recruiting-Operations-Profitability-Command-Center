@@ -4,51 +4,97 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Recruiting Operations Profitability Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body style="--accent:#0f766e;--bg:#eefdf8">
+<body>
   <main class="shell">
-    <header class="hero">
+    <header class="topbar">
       <div>
-        <p class="eyebrow">Scorecard / recruiting operations profitability and BI</p>
-        <h1>Recruiting Operations Profitability Command Center</h1>
+        <p class="eyebrow">Global recruiting operations BI</p>
+        <h1>Profitability command center for quarterly business review</h1>
       </div>
-      <aside>
-        <b>Purpose</b>
-        <span>Turn messy regional office-level signals into a ranked operating artifact with recommendations a stakeholder can act on.</span>
-      </aside>
+      <div class="brief">
+        <span>Built for leadership decisions across recruiting, sales, finance, and CRM governance.</span>
+      </div>
     </header>
-    <section class="metrics">
-      <article><span>Modeled rows</span><strong>6.0K+</strong><em>source-style</em></article>
-      <article><span>Ranked queue</span><strong>25</strong><em>regional offices</em></article>
-      <article><span>Action pool</span><strong>220</strong><em>candidates</em></article>
-      <article><span>Review time</span><strong>-6 hrs</strong><em>weekly</em></article>
+
+    <section class="metric-grid" id="metricGrid" aria-label="Executive metrics"></section>
+
+    <nav class="tabs" aria-label="Analysis surfaces">
+      <button class="active" type="button" data-view="executive">Executive Health</button>
+      <button type="button" data-view="forecast">Forecast and ROI</button>
+      <button type="button" data-view="governance">Governance Audit</button>
+    </nav>
+
+    <section class="view active" id="executiveView" aria-label="Executive health surface">
+      <div class="surface-grid">
+        <article class="panel wide">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Office priority queue</p>
+              <h2>Where leadership attention changes the quarter</h2>
+            </div>
+            <span class="status-pill">Revenue, margin, SLA, and CRM weighted</span>
+          </div>
+          <div id="officeQueue"></div>
+        </article>
+        <article class="panel">
+          <p class="eyebrow">Business health model</p>
+          <h2>Score logic</h2>
+          <div class="score-card">
+            <strong>Weighted view</strong>
+            <p>Health score combines operating margin, consultant productivity, CRM completion, feedback SLA, and time-to-revenue.</p>
+          </div>
+          <div id="healthBars" class="stacked-bars"></div>
+        </article>
+      </div>
     </section>
-    <section class="main-grid">
-      <article class="panel lead">
-        <p class="eyebrow">Metric ownership</p>
-        <h2>Priority queue</h2>
-        <table>
-          <thead><tr><th>regional office</th><th>Signal</th><th>Risk</th><th>Next move</th></tr></thead>
-          <tbody>
-            <tr><td>Segment A</td><td>KPI drift</td><td>High</td><td>Escalate with source check</td></tr>
-            <tr><td>Segment B</td><td>Roadmap opportunity</td><td>Medium</td><td>Test with clear owner</td></tr>
-            <tr><td>Segment C</td><td>Quality gap</td><td>Watch</td><td>Document metric definition</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel narrative">
-        <p class="eyebrow">What the analysis says</p>
-        <h2>Recommendations over screenshots</h2>
-        <p>The artifact is built around decisions, not dashboard decoration: each source table feeds a ranked queue, and each queue item resolves into a recommendation.</p>
-        <p>The strongest opportunities appear where performance upside, measurement quality, and operating readiness overlap.</p>
-      </article>
+
+    <section class="view" id="forecastView" aria-label="Forecast and ROI surface">
+      <div class="surface-grid">
+        <article class="panel wide">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Quarterly revenue forecast</p>
+              <h2>Service-line forecast with action guidance</h2>
+            </div>
+            <span class="status-pill">Realized revenue plus commit weighting</span>
+          </div>
+          <div id="forecastTable"></div>
+        </article>
+        <article class="panel">
+          <p class="eyebrow">ROI mix</p>
+          <h2>Where acquisition spend works hardest</h2>
+          <div id="roiBars" class="stacked-bars"></div>
+        </article>
+      </div>
+      <section class="action-strip" id="actionStrip" aria-label="Recommended actions"></section>
     </section>
-    <section class="recommendations">
-      <article><b>01</b><h3>Validate</h3><p>Confirm source definitions before scaling the insight into recurring reporting.</p></article>
-      <article><b>02</b><h3>Prioritize</h3><p>Move the highest-value regional office segment into the next operating review.</p></article>
-      <article><b>03</b><h3>Automate</h3><p>Convert the queue into a stakeholder-ready digest for repeated decisions.</p></article>
+
+    <section class="view" id="governanceView" aria-label="Governance audit surface">
+      <div class="surface-grid">
+        <article class="panel wide">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">CRM and workflow audit</p>
+              <h2>Data issues that weaken executive reporting</h2>
+            </div>
+            <span class="status-pill">Integrity, completeness, and consistency</span>
+          </div>
+          <div id="governanceTable"></div>
+        </article>
+        <article class="panel">
+          <p class="eyebrow">Process controls</p>
+          <h2>Operating fixes</h2>
+          <div id="governanceActions" class="control-list"></div>
+        </article>
+      </div>
     </section>
   </main>
+
+  <script src="src/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,482 @@
+{
+  "generated_at": "2026-05-19",
+  "headline_metrics": {
+    "q1_revenue_usd": 17017473.0,
+    "q1_profit_usd": 6280847.0,
+    "profit_margin": 0.369,
+    "quarterly_growth": 0.17,
+    "forecast_commit_usd": 19516461.0,
+    "consultant_productivity": 10.88,
+    "time_to_revenue_days": 61.4,
+    "client_acquisition_cost_usd": 5661.0,
+    "crm_completion_rate": 0.894
+  },
+  "office_rollup": [
+    {
+      "office_id": "OFF_TOKYO",
+      "office": "Tokyo",
+      "region": "APAC",
+      "currency": "JPY",
+      "revenue_usd": 2439647.0,
+      "profit_usd": 907088.0,
+      "profit_margin": 0.372,
+      "placements": 87,
+      "open_requisitions": 153,
+      "interview_to_placement": 0.269,
+      "consultant_productivity": 12.43,
+      "avg_days_to_revenue": 59.5,
+      "crm_completion_rate": 0.854,
+      "feedback_sla_rate": 0.788,
+      "health_score": 67.0
+    },
+    {
+      "office_id": "OFF_FRANKFURT",
+      "office": "Frankfurt",
+      "region": "Europe",
+      "currency": "EUR",
+      "revenue_usd": 2149761.0,
+      "profit_usd": 801800.0,
+      "profit_margin": 0.373,
+      "placements": 78,
+      "open_requisitions": 139,
+      "interview_to_placement": 0.271,
+      "consultant_productivity": 15.6,
+      "avg_days_to_revenue": 65.3,
+      "crm_completion_rate": 0.848,
+      "feedback_sla_rate": 0.852,
+      "health_score": 67.0
+    },
+    {
+      "office_id": "OFF_US_WEST",
+      "office": "US West",
+      "region": "North America",
+      "currency": "USD",
+      "revenue_usd": 2328396.0,
+      "profit_usd": 831339.0,
+      "profit_margin": 0.357,
+      "placements": 87,
+      "open_requisitions": 166,
+      "interview_to_placement": 0.265,
+      "consultant_productivity": 10.88,
+      "avg_days_to_revenue": 65.0,
+      "crm_completion_rate": 0.913,
+      "feedback_sla_rate": 0.813,
+      "health_score": 67.4
+    },
+    {
+      "office_id": "OFF_SINGAPORE",
+      "office": "Singapore",
+      "region": "APAC",
+      "currency": "SGD",
+      "revenue_usd": 2448512.0,
+      "profit_usd": 918651.0,
+      "profit_margin": 0.375,
+      "placements": 90,
+      "open_requisitions": 171,
+      "interview_to_placement": 0.234,
+      "consultant_productivity": 15.0,
+      "avg_days_to_revenue": 61.6,
+      "crm_completion_rate": 0.914,
+      "feedback_sla_rate": 0.778,
+      "health_score": 68.0
+    },
+    {
+      "office_id": "OFF_US_HQ",
+      "office": "US Headquarters",
+      "region": "North America",
+      "currency": "USD",
+      "revenue_usd": 2183394.0,
+      "profit_usd": 768787.0,
+      "profit_margin": 0.352,
+      "placements": 79,
+      "open_requisitions": 159,
+      "interview_to_placement": 0.262,
+      "consultant_productivity": 6.08,
+      "avg_days_to_revenue": 59.0,
+      "crm_completion_rate": 0.917,
+      "feedback_sla_rate": 0.834,
+      "health_score": 68.1
+    },
+    {
+      "office_id": "OFF_TORONTO",
+      "office": "Toronto",
+      "region": "North America",
+      "currency": "CAD",
+      "revenue_usd": 2582964.0,
+      "profit_usd": 970141.0,
+      "profit_margin": 0.376,
+      "placements": 85,
+      "open_requisitions": 148,
+      "interview_to_placement": 0.268,
+      "consultant_productivity": 17.0,
+      "avg_days_to_revenue": 65.8,
+      "crm_completion_rate": 0.897,
+      "feedback_sla_rate": 0.867,
+      "health_score": 68.2
+    },
+    {
+      "office_id": "OFF_SEOUL",
+      "office": "Seoul",
+      "region": "APAC",
+      "currency": "KRW",
+      "revenue_usd": 2884799.0,
+      "profit_usd": 1083041.0,
+      "profit_margin": 0.375,
+      "placements": 103,
+      "open_requisitions": 188,
+      "interview_to_placement": 0.258,
+      "consultant_productivity": 8.58,
+      "avg_days_to_revenue": 55.1,
+      "crm_completion_rate": 0.918,
+      "feedback_sla_rate": 0.808,
+      "health_score": 69.1
+    }
+  ],
+  "business_unit_rollup": [
+    {
+      "business_unit": "Executive Search",
+      "revenue_usd": 6468675.0,
+      "profit_usd": 3014563.0,
+      "acquisition_spend_usd": 727187.0,
+      "placements": 164,
+      "roi": 4.15,
+      "forecast_commit_usd": 7444168.0
+    },
+    {
+      "business_unit": "HR Consulting",
+      "revenue_usd": 2386896.0,
+      "profit_usd": 984062.0,
+      "acquisition_spend_usd": 528682.0,
+      "placements": 79,
+      "roi": 1.86,
+      "forecast_commit_usd": 2769730.0
+    },
+    {
+      "business_unit": "Technical Recruiting",
+      "revenue_usd": 6005923.0,
+      "profit_usd": 1776520.0,
+      "acquisition_spend_usd": 1211373.0,
+      "placements": 241,
+      "roi": 1.47,
+      "forecast_commit_usd": 6767191.0
+    },
+    {
+      "business_unit": "AI Platform Enablement",
+      "revenue_usd": 1057919.0,
+      "profit_usd": 302382.0,
+      "acquisition_spend_usd": 448802.0,
+      "placements": 65,
+      "roi": 0.67,
+      "forecast_commit_usd": 1231948.0
+    },
+    {
+      "business_unit": "Leadership Development",
+      "revenue_usd": 1098060.0,
+      "profit_usd": 203320.0,
+      "acquisition_spend_usd": 531253.0,
+      "placements": 60,
+      "roi": 0.38,
+      "forecast_commit_usd": 1303424.0
+    }
+  ],
+  "priority_queue": [
+    {
+      "office_id": "OFF_FRANKFURT",
+      "office": "Frankfurt",
+      "region": "Europe",
+      "priority_score": 46.4,
+      "health_score": 67.0,
+      "revenue_usd": 2149761.0,
+      "profit_margin": 0.373,
+      "quality_gap": 0.042,
+      "manual_hours": 208.9,
+      "avg_days_to_revenue": 65.3,
+      "next_move": "Compress feedback SLA and close handoff"
+    },
+    {
+      "office_id": "OFF_TORONTO",
+      "office": "Toronto",
+      "region": "North America",
+      "priority_score": 45.3,
+      "health_score": 68.2,
+      "revenue_usd": 2582964.0,
+      "profit_margin": 0.376,
+      "quality_gap": 0.035,
+      "manual_hours": 319.7,
+      "avg_days_to_revenue": 65.8,
+      "next_move": "Compress feedback SLA and close handoff"
+    },
+    {
+      "office_id": "OFF_US_WEST",
+      "office": "US West",
+      "region": "North America",
+      "priority_score": 43.9,
+      "health_score": 67.4,
+      "revenue_usd": 2328396.0,
+      "profit_margin": 0.357,
+      "quality_gap": 0.032,
+      "manual_hours": 263.6,
+      "avg_days_to_revenue": 65.0,
+      "next_move": "Compress feedback SLA and close handoff"
+    },
+    {
+      "office_id": "OFF_SINGAPORE",
+      "office": "Singapore",
+      "region": "APAC",
+      "priority_score": 35.2,
+      "health_score": 68.0,
+      "revenue_usd": 2448512.0,
+      "profit_margin": 0.375,
+      "quality_gap": 0.049,
+      "manual_hours": 227.6,
+      "avg_days_to_revenue": 61.6,
+      "next_move": "Monitor in quarterly business review"
+    },
+    {
+      "office_id": "OFF_US_HQ",
+      "office": "US Headquarters",
+      "region": "North America",
+      "priority_score": 30.7,
+      "health_score": 68.1,
+      "revenue_usd": 2183394.0,
+      "profit_margin": 0.352,
+      "quality_gap": 0.042,
+      "manual_hours": 207.7,
+      "avg_days_to_revenue": 59.0,
+      "next_move": "Monitor in quarterly business review"
+    },
+    {
+      "office_id": "OFF_TOKYO",
+      "office": "Tokyo",
+      "region": "APAC",
+      "priority_score": 30.0,
+      "health_score": 67.0,
+      "revenue_usd": 2439647.0,
+      "profit_margin": 0.372,
+      "quality_gap": 0.047,
+      "manual_hours": 232.2,
+      "avg_days_to_revenue": 59.5,
+      "next_move": "Monitor in quarterly business review"
+    },
+    {
+      "office_id": "OFF_SEOUL",
+      "office": "Seoul",
+      "region": "APAC",
+      "priority_score": 17.9,
+      "health_score": 69.1,
+      "revenue_usd": 2884799.0,
+      "profit_margin": 0.375,
+      "quality_gap": 0.043,
+      "manual_hours": 185.9,
+      "avg_days_to_revenue": 55.1,
+      "next_move": "Monitor in quarterly business review"
+    }
+  ],
+  "forecast": [
+    {
+      "business_unit": "Executive Search",
+      "q1_revenue_usd": 6468675.0,
+      "weighted_forecast_usd": 7034461.0,
+      "low_case_usd": 6260670.0,
+      "high_case_usd": 7808252.0,
+      "roi": 4.15,
+      "recommended_action": "Increase capacity"
+    },
+    {
+      "business_unit": "Technical Recruiting",
+      "q1_revenue_usd": 6005923.0,
+      "weighted_forecast_usd": 6447458.0,
+      "low_case_usd": 5738238.0,
+      "high_case_usd": 7156679.0,
+      "roi": 1.47,
+      "recommended_action": "Tighten spend"
+    },
+    {
+      "business_unit": "HR Consulting",
+      "q1_revenue_usd": 2386896.0,
+      "weighted_forecast_usd": 2608940.0,
+      "low_case_usd": 2321956.0,
+      "high_case_usd": 2895923.0,
+      "roi": 1.86,
+      "recommended_action": "Protect margin"
+    },
+    {
+      "business_unit": "Leadership Development",
+      "q1_revenue_usd": 1098060.0,
+      "weighted_forecast_usd": 1217171.0,
+      "low_case_usd": 1083282.0,
+      "high_case_usd": 1351060.0,
+      "roi": 0.38,
+      "recommended_action": "Tighten spend"
+    },
+    {
+      "business_unit": "AI Platform Enablement",
+      "q1_revenue_usd": 1057919.0,
+      "weighted_forecast_usd": 1158856.0,
+      "low_case_usd": 1031382.0,
+      "high_case_usd": 1286330.0,
+      "roi": 0.67,
+      "recommended_action": "Tighten spend"
+    }
+  ],
+  "governance_queue": [
+    {
+      "office": "Tokyo",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.1031,
+      "failed_rows": 127,
+      "severity": "High",
+      "estimated_quarterly_risk_usd": 114317.0
+    },
+    {
+      "office": "Seoul",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.095,
+      "failed_rows": 44,
+      "severity": "High",
+      "estimated_quarterly_risk_usd": 39586.0
+    },
+    {
+      "office": "US West",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.0826,
+      "failed_rows": 48,
+      "severity": "High",
+      "estimated_quarterly_risk_usd": 43192.0
+    },
+    {
+      "office": "Singapore",
+      "check_name": "duplicate candidate profile",
+      "failure_rate": 0.0738,
+      "failed_rows": 27,
+      "severity": "High",
+      "estimated_quarterly_risk_usd": 24310.0
+    },
+    {
+      "office": "Singapore",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.0738,
+      "failed_rows": 55,
+      "severity": "High",
+      "estimated_quarterly_risk_usd": 49483.0
+    },
+    {
+      "office": "US Headquarters",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.0677,
+      "failed_rows": 82,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 73847.0
+    },
+    {
+      "office": "US Headquarters",
+      "check_name": "stale close date",
+      "failure_rate": 0.0626,
+      "failed_rows": 28,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 25184.0
+    },
+    {
+      "office": "Frankfurt",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.0601,
+      "failed_rows": 42,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 37809.0
+    },
+    {
+      "office": "Frankfurt",
+      "check_name": "stale close date",
+      "failure_rate": 0.0591,
+      "failed_rows": 41,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 36914.0
+    },
+    {
+      "office": "Singapore",
+      "check_name": "stale close date",
+      "failure_rate": 0.0586,
+      "failed_rows": 74,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 66558.0
+    },
+    {
+      "office": "Toronto",
+      "check_name": "late interview feedback",
+      "failure_rate": 0.0561,
+      "failed_rows": 62,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 55791.0
+    },
+    {
+      "office": "Singapore",
+      "check_name": "missing stage owner",
+      "failure_rate": 0.0529,
+      "failed_rows": 28,
+      "severity": "Medium",
+      "estimated_quarterly_risk_usd": 25186.0
+    }
+  ],
+  "recommended_actions": [
+    {
+      "action_id": "ACT001",
+      "action": "Standardize stage-owner required fields",
+      "action_type": "Data Governance",
+      "expected_outcome": "Raise CRM completion and reduce ownerless pipeline records.",
+      "effort_hours": 22,
+      "expected_quarterly_impact_usd": 188000,
+      "owner": "Revenue Ops",
+      "status": "Ready"
+    },
+    {
+      "action_id": "ACT002",
+      "action": "Create weekly consultant productivity digest",
+      "action_type": "Executive Reporting",
+      "expected_outcome": "Move from manual partner updates to recurring business health review.",
+      "effort_hours": 18,
+      "expected_quarterly_impact_usd": 142000,
+      "owner": "BI Analyst",
+      "status": "Ready"
+    },
+    {
+      "action_id": "ACT003",
+      "action": "Add FX-normalized revenue validation",
+      "action_type": "Financial Controls",
+      "expected_outcome": "Prevent mixed-currency leakage in global performance reporting.",
+      "effort_hours": 28,
+      "expected_quarterly_impact_usd": 210000,
+      "owner": "Finance Ops",
+      "status": "In Review"
+    },
+    {
+      "action_id": "ACT004",
+      "action": "Move feedback SLA exceptions into partner review",
+      "action_type": "Process Improvement",
+      "expected_outcome": "Reduce time-to-revenue by shortening interview feedback loops.",
+      "effort_hours": 16,
+      "expected_quarterly_impact_usd": 165000,
+      "owner": "Recruiting Ops",
+      "status": "Ready"
+    },
+    {
+      "action_id": "ACT005",
+      "action": "Rebalance acquisition spend by service line ROI",
+      "action_type": "Financial Analysis",
+      "expected_outcome": "Shift spend toward higher-margin service lines and offices.",
+      "effort_hours": 24,
+      "expected_quarterly_impact_usd": 235000,
+      "owner": "Sales Ops",
+      "status": "Proposed"
+    },
+    {
+      "action_id": "ACT006",
+      "action": "Launch duplicate profile cleanup sprint",
+      "action_type": "Data Governance",
+      "expected_outcome": "Improve candidate history continuity and recommendation quality.",
+      "effort_hours": 30,
+      "expected_quarterly_impact_usd": 121000,
+      "owner": "Data Steward",
+      "status": "In Review"
+    }
+  ]
+}

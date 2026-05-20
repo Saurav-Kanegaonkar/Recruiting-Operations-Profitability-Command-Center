@@ -1,0 +1,8 @@
+office_id,office,region,timezone,currency,consultant_count,market_maturity_index
+OFF_US_HQ,US Headquarters,North America,America/New_York,USD,13,1.08
+OFF_US_WEST,US West,North America,America/Los_Angeles,USD,8,1.01
+OFF_SEOUL,Seoul,APAC,Asia/Seoul,KRW,12,1.12
+OFF_TOKYO,Tokyo,APAC,Asia/Tokyo,JPY,7,0.96
+OFF_SINGAPORE,Singapore,APAC,Asia/Singapore,SGD,6,1.04
+OFF_FRANKFURT,Frankfurt,Europe,Europe/Berlin,EUR,5,0.91
+OFF_TORONTO,Toronto,North America,America/Toronto,CAD,5,0.94
